@@ -1,0 +1,177 @@
+{
+  "candidates": {
+    "2": {
+      "calinski_harabasz": 142.49358492991132,
+      "davies_bouldin": 1.2864235461693363,
+      "inertia": 1652.3613048674522,
+      "min_train_cluster": 96,
+      "silhouette": 0.30866869426767657,
+      "stability_ari_mean": 0.9946457181635949,
+      "stability_ari_min": 0.973263789605403
+    },
+    "3": {
+      "calinski_harabasz": 119.79576258364033,
+      "davies_bouldin": 1.4148210602753737,
+      "inertia": 1354.1314762074378,
+      "min_train_cluster": 80,
+      "silhouette": 0.253757971169774,
+      "stability_ari_mean": 0.9418958298080409,
+      "stability_ari_min": 0.8710530343166136
+    },
+    "4": {
+      "calinski_harabasz": 110.82755024496355,
+      "davies_bouldin": 1.2734316096580724,
+      "inertia": 1153.549428039279,
+      "min_train_cluster": 56,
+      "silhouette": 0.24582421059086942,
+      "stability_ari_mean": 0.8527328178767757,
+      "stability_ari_min": 0.7436198295109436
+    },
+    "5": {
+      "calinski_harabasz": 101.06218387139307,
+      "davies_bouldin": 1.380552946679046,
+      "inertia": 1034.012524029513,
+      "min_train_cluster": 32,
+      "silhouette": 0.2316830901983322,
+      "stability_ari_mean": 0.8586093408847615,
+      "stability_ari_min": 0.7728477146688391
+    },
+    "6": {
+      "calinski_harabasz": 92.02667821701071,
+      "davies_bouldin": 1.5005033579554452,
+      "inertia": 955.9478694939753,
+      "min_train_cluster": 32,
+      "silhouette": 0.1993684640885436,
+      "stability_ari_mean": 0.7387278754098917,
+      "stability_ari_min": 0.5620838191940559
+    }
+  },
+  "cohort": {
+    "distinct_event_players": 602,
+    "exclusions": {
+      "insufficient_events_or_matches": 180
+    },
+    "invalid_start_x": 0,
+    "matches": 64,
+    "outfield_players_before_threshold": 561,
+    "passes_without_unambiguous_accuracy_tag": 2,
+    "passes_without_valid_end": 2,
+    "raw_event_player_roles": {
+      "DF": 196,
+      "FW": 139,
+      "GK": 41,
+      "MD": 226
+    },
+    "raw_events": 101759,
+    "retained": 381,
+    "shootout_events_excluded": 76,
+    "teams": 32
+  },
+  "features": [
+    "pass_share",
+    "duel_share",
+    "shot_share",
+    "restart_share",
+    "other_ball_share",
+    "mean_start_x",
+    "forward_pass_share",
+    "pass_accuracy"
+  ],
+  "holdout_players": 77,
+  "holdout_quality": {
+    "calinski_harabasz": 42.277698755390226,
+    "davies_bouldin": 1.2332104356201663,
+    "silhouette": 0.2997745643211265
+  },
+  "players": 381,
+  "profiles": [
+    {
+      "cluster": 1,
+      "feature_means": {
+        "duel_share": 22.718277311669688,
+        "forward_pass_share": 47.15574501998257,
+        "mean_start_x": 44.733975322214185,
+        "other_ball_share": 9.309012515973718,
+        "pass_accuracy": 86.2590643340694,
+        "pass_share": 60.02756927078773,
+        "restart_share": 5.35538767396749,
+        "shot_share": 0.8267376848069601
+      },
+      "holdout_players": 48,
+      "players": 256,
+      "role_counts": {
+        "DF": 143,
+        "FW": 5,
+        "MD": 108
+      },
+      "train_center_z": {
+        "duel_share": -0.4681443388171942,
+        "forward_pass_share": 0.36856907939829286,
+        "mean_start_x": -0.49435563401747057,
+        "other_ball_share": -0.08848726846573708,
+        "pass_accuracy": 0.3490402485325866,
+        "pass_share": 0.43800141277673454,
+        "restart_share": 0.189323661877566,
+        "shot_share": -0.4763658542339034
+      },
+      "train_players": 208
+    },
+    {
+      "cluster": 2,
+      "feature_means": {
+        "duel_share": 38.21706299159742,
+        "forward_pass_share": 31.752003852774763,
+        "mean_start_x": 62.319067872658096,
+        "other_ball_share": 10.267302037062004,
+        "pass_accuracy": 77.32548714596312,
+        "pass_share": 42.89289444065637,
+        "restart_share": 2.7604281286447523,
+        "shot_share": 3.0091647848079104
+      },
+      "holdout_players": 29,
+      "players": 125,
+      "role_counts": {
+        "DF": 2,
+        "FW": 68,
+        "MD": 55
+      },
+      "train_center_z": {
+        "duel_share": 1.0143127341039222,
+        "forward_pass_share": -0.7985663386963022,
+        "mean_start_x": 1.0711038737045206,
+        "other_ball_share": 0.19172241500909704,
+        "pass_accuracy": -0.7562538718206002,
+        "pass_share": -0.9490030610162606,
+        "restart_share": -0.4102012674013928,
+        "shot_share": 1.0321260175067895
+      },
+      "train_players": 96
+    }
+  ],
+  "seed": 42,
+  "selected_k": 2,
+  "source": "wyscout_2018_mirror",
+  "source_sha256": {
+    "events": "d789b7cd80671a0dd1263150e997d1450e1ed22cddc8beb7bb2a6266b374a869",
+    "players": "877a111cb1005b73df5645e9338bd74fb4b496bace2fbc545a72abb3b73efa2e"
+  },
+  "threshold_sensitivity_fixed_model": {
+    "100": {
+      "cluster_sizes_sorted": [
+        116,
+        241
+      ],
+      "overlap_with_main": 357,
+      "retained": 357
+    },
+    "60": {
+      "cluster_sizes_sorted": [
+        143,
+        264
+      ],
+      "overlap_with_main": 381,
+      "retained": 407
+    }
+  },
+  "train_players": 304
+}
